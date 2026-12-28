@@ -9,7 +9,7 @@ Five λ values (0, 0.4, 0.7, 0.9, 0.95) are trained side by side and compared.
 All learning is written in Python (NumPy) in `app.py`. The browser (`static/`) only draws the results in 3D.
 
 **Live demo:** https://mountain-car.onrender.com (free hosting: the first visit can take about a minute to wake up)
-
+ 
 ## Run it on your computer
 
 ```
